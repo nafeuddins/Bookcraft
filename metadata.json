@@ -1,0 +1,6 @@
+{
+  "name": "BOOKCRAFT – Image to PDF Book Creator",
+  "description": "Professional studio for converting images into print-ready PDF books, illustrated ebooks, and publishing-grade manuscripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
